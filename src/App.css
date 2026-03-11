@@ -1,0 +1,38 @@
+.movieNav{
+    /*  */
+    background-color: rgb(18, 34, 50);
+    overflow: hidden;
+}
+
+.movieNav a{
+    float:right;
+    text-align: center;
+    text-decoration: none;
+    padding: 14px;
+    margin-top: 15px;
+    font-size: 17px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    color: white
+}
+
+.movieNav a:hover{
+    background-color: #D7cdcc;
+}
+
+.movieNav a.active{
+    background-color: #9b2f2b;
+    color: white;
+}
+
+body{
+    background-color: #D7cdcc;
+}
+
+.movieButton{
+    background-color: white;
+}
+
+.movieButton:hover{
+    background-color: hsl(210, 47%, 13%, 0.5);
+}
