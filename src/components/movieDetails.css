@@ -1,0 +1,24 @@
+.movieDetails{
+    position: fixed;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    z-index: 1;
+    width: 100%;
+    height: auto;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.75);
+    color: white;
+}
+
+.movie-content{
+    text-align: center;
+    margin-right: 50px;
+}
+
+.movieDetails img{
+    margin: 150px 30px 150px 150px;
+}
